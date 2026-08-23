@@ -11,6 +11,50 @@ npm run build    # générer la version de production dans dist/
 npm run preview  # prévisualiser le build
 ```
 
+## 📸 Captures d'écran
+
+### Accueil
+Bannière carrousel, catégories, filtres et grille de produits.
+
+![Page d'accueil](docs/screenshots/accueil.png)
+
+### Filtres, tri et recherche
+Catégorie « Électronique » triée par prix croissant.
+
+![Filtres et tri](docs/screenshots/filtres.png)
+
+### Détail d'un produit
+Image, prix et remise, note, description, encart d'achat et produits similaires.
+
+![Page produit](docs/screenshots/produit.png)
+
+### Panier
+Quantités modifiables, suppression, sous-total et total calculés automatiquement.
+
+![Panier](docs/screenshots/panier.png)
+
+### Favoris, connexion, inscription et 404
+
+| Favoris | Connexion |
+| :---: | :---: |
+| ![Favoris](docs/screenshots/favoris.png) | ![Connexion](docs/screenshots/connexion.png) |
+
+| Inscription | Page 404 |
+| :---: | :---: |
+| ![Inscription](docs/screenshots/inscription.png) | ![Page 404](docs/screenshots/404.png) |
+
+### Mode sombre
+
+![Mode sombre](docs/screenshots/mode-sombre.png)
+
+### Version mobile (390 px)
+
+| Accueil | Produit | Panier |
+| :---: | :---: | :---: |
+| ![Mobile accueil](docs/screenshots/mobile-accueil.png) | ![Mobile produit](docs/screenshots/mobile-produit.png) | ![Mobile panier](docs/screenshots/mobile-panier.png) |
+
+> Captures générées automatiquement avec `node scripts/screenshots.mjs` (Chrome headless, serveur de dev lancé).
+
 ## 🛠️ Technologies
 
 - React 18, Vite 5
