@@ -83,7 +83,7 @@
 
 .banner-dots {
   position: absolute;
-  bottom: 1rem;
+  bottom: 4.5rem;
   left: 50%;
   transform: translateX(-50%);
   display: flex;
@@ -118,6 +118,10 @@
 
   .banner-emoji {
     font-size: 5rem;
+  }
+
+  .banner-dots {
+    bottom: 0.75rem;
   }
 
   .banner-arrow {
