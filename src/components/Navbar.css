@@ -11,7 +11,7 @@
   display: flex;
   align-items: center;
   gap: 0.75rem;
-  padding: 0.5rem 1rem;
+  padding: 0.5rem 2rem;
   max-width: var(--container);
   margin: 0 auto;
 }
@@ -179,7 +179,7 @@
   display: flex;
   align-items: center;
   gap: 0.2rem;
-  padding: 0.3rem 1rem;
+  padding: 0.3rem 2rem;
   overflow-x: auto;
   scrollbar-width: none;
 }
