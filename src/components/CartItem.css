@@ -1,0 +1,120 @@
+.cart-item {
+  display: grid;
+  grid-template-columns: 140px 1fr auto;
+  gap: 1.2rem;
+  padding: 1.2rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.cart-item-image {
+  background: var(--surface-2);
+  border-radius: 6px;
+  padding: 0.5rem;
+}
+
+.cart-item-image img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+  border-radius: 4px;
+}
+
+.cart-item-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  min-width: 0;
+}
+
+.cart-item-title {
+  font-size: 1.05rem;
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.cart-item-title:hover {
+  color: var(--link-hover);
+}
+
+.cart-item-stock {
+  color: var(--success);
+  font-size: 0.8rem;
+}
+
+.cart-item-unit {
+  color: var(--text-muted);
+  font-size: 0.82rem;
+}
+
+.cart-item-actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.cart-item-qty {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  overflow: hidden;
+  background: var(--surface-2);
+}
+
+.cart-item-qty button {
+  width: 36px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  font-size: 0.8rem;
+  color: var(--text);
+  transition: background var(--transition);
+}
+
+.cart-item-qty button:hover {
+  background: var(--border);
+}
+
+.cart-item-qty select {
+  border: none;
+  background: var(--surface);
+  color: var(--text);
+  height: 34px;
+  padding: 0 0.4rem;
+  text-align: center;
+  font-weight: 600;
+  cursor: pointer;
+  outline: none;
+  appearance: none;
+  min-width: 44px;
+}
+
+.cart-item-remove {
+  font-size: 0.85rem;
+  padding-left: 1rem;
+  border-left: 1px solid var(--border);
+}
+
+.cart-item-total {
+  font-size: 1.15rem;
+  text-align: right;
+  white-space: nowrap;
+}
+
+@media (max-width: 640px) {
+  .cart-item {
+    grid-template-columns: 90px 1fr;
+    gap: 0.8rem;
+  }
+
+  .cart-item-total {
+    grid-column: 2;
+    text-align: left;
+  }
+
+  .cart-item-title {
+    font-size: 0.95rem;
+  }
+}

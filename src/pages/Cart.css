@@ -1,0 +1,140 @@
+.cart-page {
+  padding-top: 1.25rem;
+}
+
+.cart-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 320px;
+  gap: 1.25rem;
+  align-items: start;
+}
+
+.cart-list {
+  padding: 1.5rem;
+}
+
+.cart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.cart-header h1 {
+  font-size: 1.7rem;
+  font-weight: 500;
+}
+
+.cart-clear {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.85rem;
+}
+
+.cart-price-label {
+  text-align: right;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.4rem;
+}
+
+.cart-subtotal {
+  text-align: right;
+  font-size: 1.15rem;
+  margin-top: 1rem;
+}
+
+/* ===== Résumé ===== */
+.cart-summary {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  position: sticky;
+  top: 120px;
+}
+
+.cart-shipping-ok {
+  color: var(--success);
+  font-size: 0.85rem;
+}
+
+.cart-shipping-info {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.cart-summary-lines {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.4rem;
+  font-size: 0.9rem;
+}
+
+.cart-summary-lines dd {
+  text-align: right;
+}
+
+.cart-total {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.2rem;
+  border-top: 1px solid var(--border);
+  padding-top: 0.8rem;
+}
+
+.cart-total strong {
+  color: var(--danger);
+}
+
+/* ===== Panier vide ===== */
+.cart-empty {
+  text-align: center;
+  padding: 4rem 1.5rem;
+  max-width: 560px;
+  margin: 2rem auto;
+}
+
+.cart-empty-icon {
+  font-size: 4rem;
+  color: var(--orange);
+  margin-bottom: 1rem;
+}
+
+.cart-empty h1 {
+  font-size: 1.6rem;
+  margin-bottom: 0.5rem;
+}
+
+.cart-empty p {
+  color: var(--text-muted);
+  margin-bottom: 1.5rem;
+}
+
+.cart-empty-actions {
+  display: flex;
+  justify-content: center;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 900px) {
+  .cart-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .cart-summary {
+    position: static;
+  }
+
+  .cart-list {
+    padding: 1rem;
+  }
+
+  .cart-header h1 {
+    font-size: 1.4rem;
+  }
+}
