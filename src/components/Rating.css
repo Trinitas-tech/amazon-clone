@@ -1,0 +1,28 @@
+.rating {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.85rem;
+}
+
+.rating-stars {
+  display: inline-flex;
+  color: var(--star);
+  gap: 1px;
+}
+
+.rating-value {
+  font-weight: 600;
+}
+
+.rating-reviews {
+  color: var(--link);
+}
+
+.rating-lg {
+  font-size: 1.05rem;
+}
+
+.rating-sm {
+  font-size: 0.75rem;
+}

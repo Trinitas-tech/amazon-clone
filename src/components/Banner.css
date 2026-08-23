@@ -1,0 +1,142 @@
+.banner {
+  position: relative;
+  overflow: hidden;
+  height: 380px;
+  color: #fff;
+}
+
+.banner-track {
+  display: flex;
+  height: 100%;
+  transition: transform 0.6s ease;
+}
+
+.banner-slide {
+  flex: 0 0 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2rem 8%;
+  gap: 2rem;
+}
+
+.banner-content {
+  max-width: 520px;
+  animation: fadeIn 0.6s ease both;
+}
+
+.banner-content h1 {
+  font-size: 2.6rem;
+  line-height: 1.15;
+  margin-bottom: 0.6rem;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.banner-content p {
+  font-size: 1.2rem;
+  margin-bottom: 1.4rem;
+  opacity: 0.95;
+}
+
+.banner-emoji {
+  font-size: 9rem;
+  filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.35));
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-14px);
+  }
+}
+
+.banner-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 48px;
+  height: 90px;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  font-size: 1.4rem;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 6px;
+  transition: background var(--transition);
+}
+
+.banner-arrow:hover {
+  background: rgba(0, 0, 0, 0.45);
+}
+
+.banner-arrow-left {
+  left: 0.5rem;
+}
+
+.banner-arrow-right {
+  right: 0.5rem;
+}
+
+.banner-dots {
+  position: absolute;
+  bottom: 1rem;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 0.5rem;
+}
+
+.banner-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.5);
+  transition: background var(--transition), transform var(--transition);
+}
+
+.banner-dot.active {
+  background: var(--orange);
+  transform: scale(1.25);
+}
+
+@media (max-width: 768px) {
+  .banner {
+    height: 280px;
+  }
+
+  .banner-content h1 {
+    font-size: 1.7rem;
+  }
+
+  .banner-content p {
+    font-size: 1rem;
+  }
+
+  .banner-emoji {
+    font-size: 5rem;
+  }
+
+  .banner-arrow {
+    width: 36px;
+    height: 60px;
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .banner {
+    height: 240px;
+  }
+
+  .banner-slide {
+    padding: 1.5rem 3rem;
+  }
+
+  .banner-emoji {
+    display: none;
+  }
+}
