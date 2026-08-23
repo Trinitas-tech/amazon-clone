@@ -1,0 +1,47 @@
+.notfound {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 4rem 1rem;
+  text-align: center;
+}
+
+.notfound-dog {
+  font-size: 5rem;
+  animation: float 3s ease-in-out infinite;
+}
+
+.notfound-code {
+  font-size: 5rem;
+  font-weight: 800;
+  color: var(--orange);
+  line-height: 1;
+  margin: 0.5rem 0;
+}
+
+.notfound h1 {
+  font-size: 1.6rem;
+  margin-bottom: 0.8rem;
+}
+
+.notfound-text {
+  color: var(--text-muted);
+  margin-bottom: 1.8rem;
+  line-height: 1.6;
+}
+
+.notfound-actions {
+  display: flex;
+  justify-content: center;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 480px) {
+  .notfound-code {
+    font-size: 3.5rem;
+  }
+
+  .notfound h1 {
+    font-size: 1.25rem;
+  }
+}
