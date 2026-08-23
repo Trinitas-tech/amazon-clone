@@ -1,0 +1,126 @@
+.footer {
+  margin-top: 3rem;
+  color: #ddd;
+}
+
+.footer-top {
+  width: 100%;
+  background: #37475a;
+  color: #fff;
+  padding: 0.9rem;
+  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  transition: background var(--transition);
+}
+
+.footer-top:hover {
+  background: #485769;
+}
+
+.footer-columns {
+  background: var(--nav-bg-2);
+  max-width: none;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 2rem;
+  padding: 2.5rem 1rem;
+}
+
+.footer-columns > .footer-col {
+  max-width: 260px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.footer-col h4 {
+  color: #fff;
+  font-size: 1rem;
+  margin-bottom: 0.7rem;
+}
+
+.footer-col li {
+  margin-bottom: 0.4rem;
+  font-size: 0.85rem;
+}
+
+.footer-col a:hover {
+  text-decoration: underline;
+  color: #fff;
+}
+
+.footer-bottom {
+  background: var(--nav-bg);
+  padding: 1.5rem 0;
+  border-top: 1px solid #3a4553;
+}
+
+.footer-bottom-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  text-align: center;
+}
+
+.footer-logo {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #fff;
+}
+
+.footer-social {
+  display: flex;
+  gap: 0.7rem;
+}
+
+.footer-social a {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--nav-bg-2);
+  display: grid;
+  place-items: center;
+  color: #fff;
+  transition: background var(--transition), transform var(--transition);
+}
+
+.footer-social a:hover {
+  background: var(--orange);
+  color: #0f1111;
+  transform: translateY(-2px);
+}
+
+.footer-legal {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  font-size: 0.78rem;
+}
+
+.footer-legal a:hover {
+  text-decoration: underline;
+}
+
+.footer-copy {
+  font-size: 0.75rem;
+  color: #999;
+  max-width: 600px;
+}
+
+@media (max-width: 900px) {
+  .footer-columns {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-columns {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 1.5rem;
+  }
+}
