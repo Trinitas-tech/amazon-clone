@@ -48,7 +48,7 @@ export default function Navbar() {
           <FaMapMarkerAlt />
           <div>
             <span className="navbar-small">Livrer à</span>
-            <strong>Paris 75001</strong>
+            <strong>Wetteren 9230</strong>
           </div>
         </div>
 

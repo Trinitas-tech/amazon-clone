@@ -52,9 +52,9 @@ const shot = async (name, fullPage = false) => {
 // Pré-remplit le panier et les favoris via localStorage
 const seed = `
   localStorage.setItem('amazoom-cart', JSON.stringify([
-    { id: 1, title: 'Casque sans fil SoundMax Pro à réduction de bruit', price: 199.99, image: '/src/assets/products/p1.svg', quantity: 1 },
-    { id: 13, title: 'Baskets de running AeroRun légères et respirantes', price: 79.95, image: '/src/assets/products/p13.svg', quantity: 2 },
-    { id: 18, title: 'Guide complet JavaScript moderne & React - 3e édition', price: 39, image: '/src/assets/products/p18.svg', quantity: 1 },
+    { id: 1, title: 'Casque sans fil SoundMax Pro à réduction de bruit', price: 199.99, image: '/src/assets/products/p1.png', quantity: 1 },
+    { id: 13, title: 'Baskets de running AeroRun légères et respirantes', price: 79.95, image: '/src/assets/products/p13.png', quantity: 2 },
+    { id: 18, title: 'Guide complet JavaScript moderne & React - 3e édition', price: 39, image: '/src/assets/products/p18.png', quantity: 1 },
   ]));
   localStorage.setItem('amazoom-favorites', JSON.stringify([1, 9, 22]));
   localStorage.setItem('amazoom-theme', JSON.stringify('light'));
